@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 0;
+}
+
+header .contenedor {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+}
+
+.logo span {
+    color: #00aaff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+nav ul li a.activo,
+nav ul li a:hover {
+    color: #00aaff;
+}
+
+.boletin {
+    display: flex;
+    background: #111;
+    color: #fff;
+    text-align: left;
+    padding: 5px;
+    align-items: center;
+}
+.boletin h2 {
+    padding-left: 70px;
+    padding-top: 5px;
+}
+
+.boletin form {
+    margin-top: 5px;
+    margin-left: 1000px;
+}
+
+.boletin input {
+    padding: 10px;
+    border: none;
+    width: 250px;
+    max-width: 80%;
+}
+
+.boletin button {
+    padding: 10px 20px;
+    border: none;
+    background: #e8491d;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.boletin button:hover {
+    background: #cf3b14;
+}
+.separacion{
+    padding: 3px;
+    background-color: #00aaff;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contenedor-nosotros {
+    display: flex;
+    gap: 20px;
+    max-width: 1700px;
+    margin: auto;
+    padding-top: 20px;
+    background:#fff;
+}
+.rejas{
+    background:  #b9b9b9;
+    color: #111;
+    margin-top: 2px;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+.nosotros2 {
+   width: auto;
+     background: #fff;
+    color: #fff;
+    padding: 15px;
+    margin-top: 20px;;
+    
+}
+.nosotros2 h3{
+    color: #111;
+}
+
+
+.nosotros3 {
+    width: auto;
+     background: #fff;
+    color: #fff;
+    padding: 15px;
+    margin-top: 20px;
+    
+}
+.nosotros4{
+    width: auto;
+     background: #fff;
+    color: #fff;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+.quehacemos {
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+   height: fit-content;
+    width: 1000px;
+    margin-left: 30%;
+}
+
+
+footer {
+    background: #00aaff;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+}

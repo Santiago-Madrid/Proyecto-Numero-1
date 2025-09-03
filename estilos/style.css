@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 15px 0;
+}
+
+header .contenedor {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+}
+
+.logo span {
+    color: #00aaff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+nav ul li a.activo,
+nav ul li a:hover {
+    color: #00aaff;
+}
+
+.cabecera {
+    position: relative;
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+}
+
+.cabecera .entrada {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    filter: brightness(50%); 
+}
+
+.cabecera-texto {
+    position: absolute;
+    top: 50%;               
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    padding: 0 20px;
+}
+
+.cabecera-texto h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.cabecera-texto p {
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.boletin {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.boletin form {
+    margin-top: 10px;
+}
+
+.boletin input {
+    padding: 10px;
+    border: none;
+    width: 250px;
+    max-width: 80%;
+}
+
+.boletin button {
+    padding: 10px 20px;
+    border: none;
+    background: #e8491d;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.boletin button:hover {
+    background: #cf3b14;
+}
+
+/* Servicios */
+.servicios {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.servicio {
+    flex: 1;
+    min-width: 250px;
+    max-width: 300px;
+}
+
+.servicio img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #00aaff;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
